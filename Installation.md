@@ -1,3 +1,4 @@
+# Installation
 Follow these steps to set up and run the application locally:
 
 1. Clone the Repository
@@ -27,4 +28,13 @@ CLIENT_SECRET=your-client-secret
 ```bash
 npm run dev
 ```
-
+# Dependencies
+- Packages and versions 
+```
+    "nodemon": "^3.0.1",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+```
