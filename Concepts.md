@@ -1,17 +1,26 @@
 ## Spotify
-* Get artist infos from `/search` endpoint
-  * As params is passed
-     ```javascript
-     params: {
-         q: artist, // artist name
-         type: "artist", // artist as tipe
-         limit: 5 // limite by 5
-     }   
-     ```
-     * `q` <sub>string</sub> `Required` - The search query.
-     * `type` <sub>array of strings</sub> `Required` - A comma-separated list of item types to search across.
-     * `limit` <sub>integer</sub> - The maximum number of results to return in each item type.
-  * For response is get the followers fields
+* Get artist infos from `/search` endpoint by [Axios config API Calls baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
+  * Request
+     * Headers
+          ```javascript
+          headers: {
+              "Authorization": `${await apiToken.getToken()}`
+          }
+          ```
+          * `Authorization` - Bearer token to get API access
+          * `apiToken.getToken()` - [Generate/Get API token](https://github.com/gabrielsrs/TopTunes/wiki/Concepts/_edit#utils)
+     * Params
+          ```javascript
+          params: {
+              q: artist, // artist name
+              type: "artist", // artist as tipe
+              limit: 5 // limite by 5
+          }   
+          ```
+          * `q` <sub>string</sub> `Required` - The search query.
+          * `type` <sub>array of strings</sub> `Required` - A comma-separated list of item types to search across.
+          * `limit` <sub>integer</sub> - The maximum number of results to return in each item type.
+  * Response
      ```javascript
      {
          id,
@@ -29,9 +38,85 @@
      * `followers` <sub>object</sub> - Information about the followers of the artist.
          * `total` <sub>integer</sub> - The total number of followers.
 
-* Top tracks of a artist from `/artists/{id}/top-tracks` endpoint
+***
 
+* Top tracks of a artist from `/artists/{id}/top-tracks` endpoint by [Axios config API Calls baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
+  * Request
+     * Headers
+          ```javascript
+          headers: {
+              "Authorization": `${await apiToken.getToken()}`
+          }
+          ```
+          * `Authorization` - Bearer token to get API access
+          * `apiToken.getToken()` - [Generate/Get API token](https://github.com/gabrielsrs/TopTunes/wiki/Concepts/_edit#utils)
+  * Response
+     ```javascript
+     {
+        name,
+        album: { external_urls: { spotify: spotify } },
+        album: { images: images }
+     }
+     ```
+     * `name` <sub>string</sub> - The name of the track.
+     * `album` <sub>object</sub> - The album on which the track appears.
+         * `external_urls` <sub>object</sub> - Known external URLs for this album.
+              * `spotify` <sub>string</sub> - The Spotify URL for the object.
+     * `images` <sub>array of ImageObject</sub> - The cover art for the album in various sizes, widest first.
 
+***
+
+* Albums from a artist from `/artists/{id}/albums` endpoint by [Axios config API Calls baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
+  * Request
+     * Headers
+          ```javascript
+          headers: {
+              "Authorization": `${await apiToken.getToken()}`
+          }
+          ```
+          * `Authorization` - Bearer token to get API access
+          * `apiToken.getToken()` - [Generate/Get API token](https://github.com/gabrielsrs/TopTunes/wiki/Concepts/_edit#utils)
+     * Params
+          ```javascript
+          params: {
+              limit: 1
+          }   
+          ```
+          * `limit` <sub>integer</sub> `Required` - The maximum number of items in the response
+  * Response
+     ```javascript
+     response.data.items[0].images
+     ```
+     * `images` <sub>array of ImageObject</sub> - The cover art for the album in various sizes, widest first.
+
+## Utils
+  * Token
+     * Get token method
+          * Validate stored token
+          * Get new token by _fetchToken() method, highlighted below
+          * Return valid token
+     * Fetch token method
+          * Token from `/token` endpoint by [Axios config refresh token baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
+              * Request
+                   * Data
+                     ```
+                     {
+                         grant_type: "client_credentials",
+                         client_id: process.env.CLIENT_ID,
+                         client_secret: process.env.CLIENT_SECRET
+                     }
+                     ```
+                     * `client_id` - Client ID spotify from .env
+                     * `client_secret` - Client Secret spotify from .env
+              * Response
+                   ```javascript
+                   { 
+                       access_token, 
+                       token_type, 
+                       expires_in // Convert to Data object
+                   }
+                   ```
+          * Save token locally
 
 ## Dependencies
     - Axios
