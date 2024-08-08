@@ -8,7 +8,7 @@
           }
           ```
           * `Authorization` - Bearer token to get API access
-          * `apiToken.getToken()` - [Generate/Get API token](https://github.com/gabrielsrs/TopTunes/wiki/Concepts/_edit#utils)
+          * `apiToken.getToken()` - [Generate/Get API token](https://github.com/gabrielsrs/TopTunes/wiki/Concepts#utils)
      * Params
           ```javascript
           params: {
@@ -49,7 +49,7 @@
           }
           ```
           * `Authorization` - Bearer token to get API access
-          * `apiToken.getToken()` - [Generate/Get API token](https://github.com/gabrielsrs/TopTunes/wiki/Concepts/_edit#utils)
+          * `apiToken.getToken()` - [Generate/Get API token](https://github.com/gabrielsrs/TopTunes/wiki/Concepts#utils)
   * Response
      ```javascript
      {
@@ -75,7 +75,7 @@
           }
           ```
           * `Authorization` - Bearer token to get API access
-          * `apiToken.getToken()` - [Generate/Get API token](https://github.com/gabrielsrs/TopTunes/wiki/Concepts/_edit#utils)
+          * `apiToken.getToken()` - [Generate/Get API token](https://github.com/gabrielsrs/TopTunes/wiki/Concepts#utils)
      * Params
           ```javascript
           params: {
