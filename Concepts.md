@@ -130,10 +130,78 @@
 > Socket.IO is a powerful library that facilitates real-time, bidirectional, and event-based communication between web clients and servers. Used here for  live updates, such as real-time search results, live data feeds, and instant error handling.
 
 ## Assets
-    - Color Scheme
-    - Figures
-      - To References
-    - Patterns
-      - To References
-    - Icons/SVG
-      - To References
+* Color scheme
+  * Base colors
+    * Blue - `#0C06C7` 
+    * Green - `#1ED760` 
+    * Merino - `#F5EFE0`
+
+  * root vars
+    ```css
+    :root {
+      --white-clr: #FFFFFF;
+      --black-clr: #000000;
+      --main-clr: #0C06C7;
+      --second-clr: #1ED760;
+      --button-hover-clr: #13BC4F;
+      --sub-text-clr: #333333;
+      --components-grey-clr: #555555;
+      --background-clr: #F5EFE0;
+      --background-mask-clr: #f5efe0e6;
+      --components-background-clr: #f5e2d5;
+      --transparent-clr: #ffffff00;
+    }
+    ```
+* Figures
+     > Figures is used with is a free set of open-Source illustrations, with invisible background.
+
+     * Home page
+
+       <img alt="DancingDoodle.png" src="https://github.com/gabrielsrs/TopTunes/blob/master/src/public/assets/figures/DancingDoodle.png" width="20%">
+     * About page
+
+       <img alt="ZombieingDoodle.png" src="https://github.com/gabrielsrs/TopTunes/blob/master/src/public/assets/figures/ZombieingDoodle.png" width="20%">
+     * 404 page
+
+       <img alt="MessyDoodle.png" src="https://github.com/gabrielsrs/TopTunes/blob/master/src/public/assets/figures/MessyDoodle.png" width="20%">
+
+
+* Patterns
+     > A simple online pattern generator, to fill parts from the background.
+
+     * Home page
+
+       <img alt="lines.png" src="https://github.com/gabrielsrs/TopTunes/blob/master/src/public/assets/images/lines.png" width="20%">
+     * About page
+
+       <img alt="doodle.png" src="https://github.com/gabrielsrs/TopTunes/blob/master/src/public/assets/images/doodle.png" width="20%">
+     * Search page
+
+       <img alt="plus.png" src="https://github.com/gabrielsrs/TopTunes/blob/master/src/public/assets/images/plus.png" width="20%">
+
+* Icons
+     > Use to improve user interface design and enhance user experience.
+
+     * Disc (Used in navbar and 404 page)
+
+       <img alt="disc.svg" src="https://github.com/user-attachments/assets/57abecc7-c375-45d7-923d-c6bc703b9b8e" width="4%">
+
+     * Spotify (Used in search page, to artist/music <a> tags)
+
+       <img alt="spotfy.svg" src="https://github.com/user-attachments/assets/67138441-105c-42e7-9301-513f4b6abd85" width="4%">
+
+     * Menu (Used in resize width to show nav options)
+
+       <img alt="menu.svg" src="https://github.com/user-attachments/assets/74beb5dc-6bc6-4c66-8170-a5ee0eb1d2a8" width="4%">
+
+     * Submit (Used in search page to find artists)
+
+       <img alt="submit.svg" src="https://github.com/user-attachments/assets/7025991d-6552-40d8-8255-78924119f0ae" width="4%">
+     
+     * Down Arrow (Used in resize width to show tracks)
+
+       <img alt="downArrow.svg" src="https://github.com/user-attachments/assets/4845da6c-8c12-48c3-84b6-150805ee1f19" width="4%">
+
+     * Up Arrow (Used in resize width to hide tracks)
+
+       <img alt="upArrow.svg" src="https://github.com/user-attachments/assets/52e5da1f-8d31-4619-b894-1953c8f97c0d" width="4%">
