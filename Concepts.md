@@ -1,4 +1,4 @@
-## Spotify
+## Spotify [:link:](https://github.com/gabrielsrs/TopTunes/tree/master/src/services/spotifyApi)
 * Get artist infos from [`/search`](https://developer.spotify.com/documentation/web-api/reference/search) endpoint by [Axios config API Calls baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
   * Request
      * Headers
@@ -88,8 +88,9 @@
      response.data.items[0].images
      ```
      * `images` <sub>array of ImageObject</sub> - The cover art for the album in various sizes, widest first.
+  * [Wiki References]()
 
-## Utils
+## Utils [:link:](https://github.com/gabrielsrs/TopTunes/tree/master/src/utils)
   * Token
      * Get token method
           * Validate stored token
@@ -118,7 +119,7 @@
                    ```
           * Save token locally
 
-## Dependencies
+## Dependencies [:link:](https://github.com/gabrielsrs/TopTunes/blob/master/package.json)
 * Axios
 > Axios is a robust and user-friendly HTTP client designed for making asynchronous HTTP requests to REST endpoints. It is particularly well-suited for interacting with the Spotify Web API, allowing you to easily send requests and handle responses efficiently.
 * Express
@@ -129,14 +130,14 @@
 * SocketIO
 > Socket.IO is a powerful library that facilitates real-time, bidirectional, and event-based communication between web clients and servers. Used here for  live updates, such as real-time search results, live data feeds, and instant error handling.
 
-## Assets
+## Public [:link:](https://github.com/gabrielsrs/TopTunes/tree/master/src/public)
 * Color scheme
   * Base colors
     * Blue - `#0C06C7` 
     * Green - `#1ED760` 
     * Merino - `#F5EFE0`
 
-  * root vars
+  * CSS root vars
     ```css
     :root {
       --white-clr: #FFFFFF;
@@ -165,6 +166,8 @@
 
        <img alt="MessyDoodle.png" src="https://github.com/gabrielsrs/TopTunes/blob/master/src/public/assets/figures/MessyDoodle.png" width="20%">
 
+     * [Wiki References](https://github.com/gabrielsrs/TopTunes/wiki/References#figures---open-doodles)
+
 
 * Patterns
      > A simple online pattern generator, to fill parts from the background.
@@ -178,6 +181,9 @@
      * Search page
 
        <img alt="plus.png" src="https://github.com/gabrielsrs/TopTunes/blob/master/src/public/assets/images/plus.png" width="20%">
+
+     * [Wiki References](https://github.com/gabrielsrs/TopTunes/wiki/References#backgrounds-patterns)
+
 
 * Icons
      > Use to improve user interface design and enhance user experience.
@@ -205,3 +211,5 @@
      * Up Arrow (Used in resize width to hide tracks)
 
        <img alt="upArrow.svg" src="https://github.com/user-attachments/assets/52e5da1f-8d31-4619-b894-1953c8f97c0d" width="4%">
+
+     * [Wiki References](https://github.com/gabrielsrs/TopTunes/wiki/References#icons)
