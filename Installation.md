@@ -25,13 +25,17 @@ CLIENT_SECRET=your-client-secret
 ```
 
 5. Start the Application
+- Use when have nodemon Installed
 ```bash
 npm run dev
 ```
+- Use to run on node
+```bash
+npm run dev-node
+```
 ## Dependencies
 - Packages and versions 
-```
-    "nodemon": "^3.0.1",
+```txt
     "axios": "^1.7.2",
     "dotenv": "^16.4.5",
     "ejs": "^3.1.10",
