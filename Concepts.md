@@ -1,5 +1,5 @@
 ## Spotify
-* Get artist infos from `/search` endpoint by [Axios config API Calls baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
+* Get artist infos from [`/search`](https://developer.spotify.com/documentation/web-api/reference/search) endpoint by [Axios config API Calls baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
   * Request
      * Headers
           ```javascript
@@ -40,7 +40,7 @@
 
 ***
 
-* Top tracks of a artist from `/artists/{id}/top-tracks` endpoint by [Axios config API Calls baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
+* Top tracks of a artist from [`/artists/{id}/top-tracks`](https://developer.spotify.com/documentation/web-api/reference/get-an-artists-top-tracks) endpoint by [Axios config API Calls baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
   * Request
      * Headers
           ```javascript
@@ -66,7 +66,7 @@
 
 ***
 
-* Albums from a artist from `/artists/{id}/albums` endpoint by [Axios config API Calls baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
+* Albums from a artist from [`/artists/{id}/albums`](https://developer.spotify.com/documentation/web-api/reference/get-an-artists-albums) endpoint by [Axios config API Calls baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
   * Request
      * Headers
           ```javascript
@@ -96,7 +96,7 @@
           * Get new token by _fetchToken() method, highlighted below
           * Return valid token
      * Fetch token method
-          * Token from `/token` endpoint by [Axios config refresh token baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
+          * Token from [`/token`](https://developer.spotify.com/documentation/web-api/tutorials/getting-started) endpoint by [Axios config refresh token baseURL](https://github.com/gabrielsrs/TopTunes/wiki/Configurations#axios-config)
               * Request
                    * Data
                      ```
