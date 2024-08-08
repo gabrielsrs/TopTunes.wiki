@@ -119,11 +119,16 @@
           * Save token locally
 
 ## Dependencies
-    - Axios
-    - Express
-    - Ejs
-      - Partials
-    - SocketIO
+* Axios
+> Axios is a robust and user-friendly HTTP client designed for making asynchronous HTTP requests to REST endpoints. It is particularly well-suited for interacting with the Spotify Web API, allowing you to easily send requests and handle responses efficiently.
+* Express
+> Express is a fast, unopinionated, and minimalist web framework for Node.js. It is used for building web applications and APIs, handling routing, middleware, and more.
+* EJS (Embedded JavaScript)
+> EJS is a simple templating language that lets you generate HTML markup with plain JavaScript. It integrates easily with Express to render dynamic web pages.
+>> * Partials - Partials in EJS allow you to reuse pieces of your templates (like headers, footers, etc.) across different pages, making your code more modular and easier to maintain.
+* SocketIO
+> Socket.IO is a powerful library that facilitates real-time, bidirectional, and event-based communication between web clients and servers. Used here for  live updates, such as real-time search results, live data feeds, and instant error handling.
+
 ## Assets
     - Color Scheme
     - Figures
